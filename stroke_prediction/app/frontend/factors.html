@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фактори ризику</title>
+    <link rel="stylesheet" href="factors.css" />
+</head>
+<body>
+    <main class="page">
+        <section class="factors-card">
+            <div class="factors-header">
+                <h1>Фактори ризику</h1>
+            </div>
+
+            <div id="factorsGrid" class="factors-grid"></div>
+
+            <div class="factors-actions">
+                <button
+                    type="button"
+                    class="secondary-btn"
+                    onclick="window.location.href='result.html'"
+                >
+                    Назад до результату
+                </button>
+
+                <button
+                    type="button"
+                    class="primary-btn"
+                    onclick="window.location.href='form.html'"
+                >
+                    Новий прогноз
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typeof loadFactorsPage === "function") {
+                loadFactorsPage();
+            } else {
+                console.error("loadFactorsPage не знайдено. Перевір app.js");
+            }
+        });
+    </script>
+</body>
+</html>

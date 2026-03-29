@@ -1,0 +1,66 @@
+<svg width="560" height="470" viewBox="0 0 560 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="285" cy="205" rx="165" ry="145" fill="#D7E9FC"></ellipse>
+  <ellipse cx="405" cy="220" rx="120" ry="110" fill="#C6DEF8"></ellipse>
+  <ellipse cx="305" cy="335" rx="78" ry="82" fill="#CBE2FA"></ellipse>
+  <circle cx="308" cy="118" r="100" fill="#EEF5FC"></circle>
+
+  <path d="M274 70
+           C245 63, 218 86, 220 116
+           C222 141, 240 160, 265 163
+           C280 165, 293 161, 304 153
+           C314 160, 327 165, 342 163
+           C367 160, 385 141, 387 116
+           C389 85, 361 61, 332 70
+           C321 73, 312 79, 304 88
+           C296 79, 286 73, 274 70Z" fill="#FF8BB5"></path>
+
+  <path d="M242 96
+           C248 84, 261 77, 275 80
+           M259 133
+           C271 141, 286 145, 302 144
+           M315 146
+           C331 145, 345 139, 355 128
+           M330 92
+           C340 82, 356 80, 367 90
+           M302 88
+           C302 118, 302 148, 302 172" stroke="#E85B9A" stroke-width="5" stroke-linecap="round"></path>
+
+  <path d="M287 385
+           C287 385, 222 336, 206 304
+           C196 284, 202 257, 228 248
+           C249 241, 269 250, 281 268
+           C292 250, 313 241, 334 248
+           C360 257, 366 284, 356 304
+           C340 336, 287 385, 287 385Z" fill="#F54545"></path>
+
+  <path d="M176 322 H230
+           L248 302 L270 334
+           L292 286 L314 322
+           H382" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <path d="M436 127
+           L514 157
+           V235
+           L436 312
+           L358 235
+           V157
+           L436 127Z" fill="url(#shieldGrad)"></path>
+
+  <rect x="427" y="186" width="18" height="67" rx="4" fill="white"></rect>
+  <rect x="402" y="210" width="68" height="18" rx="4" fill="white"></rect>
+
+  <circle cx="198" cy="205" r="7" fill="#FFFFFF" opacity="0.95"></circle>
+  <rect x="194" y="186" width="8" height="38" rx="4" fill="#FFFFFF" opacity="0.95"></rect>
+  <rect x="179" y="201" width="38" height="8" rx="4" fill="#FFFFFF" opacity="0.95"></rect>
+
+  <circle cx="402" cy="355" r="6" fill="#FFFFFF" opacity="0.95"></circle>
+  <rect x="399" y="342" width="6" height="26" rx="3" fill="#FFFFFF" opacity="0.95"></rect>
+  <rect x="389" y="352" width="26" height="6" rx="3" fill="#FFFFFF" opacity="0.95"></rect>
+
+  <defs>
+    <linearGradient id="shieldGrad" x1="436" y1="127" x2="436" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#62A8FF"></stop>
+      <stop offset="1" stop-color="#2E84EE"></stop>
+    </linearGradient>
+  </defs>
+</svg>

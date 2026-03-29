@@ -1,0 +1,46 @@
+{
+    "target_col": "stroke",
+    "numeric_features": [
+        "age",
+        "avg_glucose_level",
+        "bmi"
+    ],
+    "binary_features": [
+        "hypertension",
+        "heart_disease"
+    ],
+    "categorical_features": [
+        "gender",
+        "ever_married",
+        "work_type",
+        "Residence_type",
+        "smoking_status"
+    ],
+    "transformed_feature_names": [
+        "age",
+        "avg_glucose_level",
+        "bmi",
+        "hypertension",
+        "heart_disease",
+        "gender_Female",
+        "gender_Male",
+        "gender_Other",
+        "ever_married_No",
+        "ever_married_Yes",
+        "work_type_Govt_job",
+        "work_type_Never_worked",
+        "work_type_Private",
+        "work_type_Self-employed",
+        "work_type_children",
+        "Residence_type_Rural",
+        "Residence_type_Urban",
+        "smoking_status_Unknown",
+        "smoking_status_formerly smoked",
+        "smoking_status_never smoked",
+        "smoking_status_smokes"
+    ],
+    "dropped_columns": [
+        "id"
+    ],
+    "encoding_method": "One-Hot Encoding"
+}

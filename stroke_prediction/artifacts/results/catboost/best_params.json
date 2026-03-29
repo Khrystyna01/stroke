@@ -1,0 +1,12 @@
+{
+    "classifier__depth": 4,
+    "classifier__learning_rate": 0.03,
+    "classifier__iterations": 300,
+    "classifier__l2_leaf_reg": 7,
+    "classifier__random_strength": 1.0,
+    "classifier__border_count": 128,
+    "classifier__class_weights": [
+        1.0,
+        4.0
+    ]
+}
